@@ -22,11 +22,11 @@
     "minAndroidSdk": 30
   },
   "sideload": {
-    "version": "1.2.1",
-    "versionCode": 1020013,
-    "releaseDate": "2026-11-22T06:03:21Z",
-    "apkUrl": "https://github.com/strmrdev/strmr-releases/releases/download/v1.2.1/STRMR-1.2.1.apk",
-    "releaseNotes": "https://github.com/strmrdev/strmr-releases/releases/tag/v1.2.1",
+    "version": "1.2.2",
+    "versionCode": 1020023,
+    "releaseDate": "2026-12-07T02:18:36Z",
+    "apkUrl": "https://github.com/strmrdev/strmr-releases/releases/download/v1.2.2/STRMR-1.2.2.apk",
+    "releaseNotes": "https://github.com/strmrdev/strmr-releases/releases/tag/v1.2.2",
     "minAndroidSdk": 30
   },
   "sideload-dev": {
